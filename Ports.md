@@ -2,6 +2,7 @@
 
 | Game | Origin | Source |
 | - | - | - |
+| Gran Turismo 4 | PS2 | https://github.com/matt-pulsipher/GT4-revisited/releases |
 | Blue Dragon | X360 | https://github.com/JayElDragon/blue-dragon-android/releases |
 | Eternal Sonata | X360 | https://github.com/birabittoh/EternalSonataReprise/releases |
 | Forza Horizon 2 | X360 | https://github.com/arcanite24/lavender-shift/releases |
@@ -15,6 +16,7 @@
 | Uncharted Collection | PS4 | https://github.com/revvv991/uncharted-android/releases |
 | Zelda Twilight Princess | NGC | https://github.com/TwilitRealm/dusklight/releases |
 | Wind Waker HD | Wii U | https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases |
+| Pokemon Pokopia | Switch 2 | https://github.com/Dittobyte/Recompia/releases |
 
 Drivers
 
