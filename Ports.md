@@ -2,21 +2,22 @@
 
 | Game | Origin | Source |
 | - | - | - |
-| Gran Turismo 4 | PS2 | https://github.com/matt-pulsipher/GT4-revisited/releases |
+| Bloodborne | PS4 | https://github.com/ducvd89/Bloodborne-Android/releases |
 | Blue Dragon | X360 | https://github.com/JayElDragon/blue-dragon-android/releases |
 | Eternal Sonata | X360 | https://github.com/birabittoh/EternalSonataReprise/releases |
 | Forza Horizon 2 | X360 | https://github.com/arcanite24/lavender-shift/releases |
+| God of War III Remastered | PS4 | https://github.com/zFitness/gow3_android/releases |
 | GoldenEye 007 (PC via DroidDeck) | X360 | https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp/releases |
 | Grand Theft Auto IV | X360 | https://github.com/vaduur/LibertyRecompAndroid/releases |
 | Grand Theft Auto V | X360 | https://github.com/andrewnakas/gtav-recomp/releases |
+| Gran Turismo 4 | PS2 | https://github.com/matt-pulsipher/GT4-revisited/releases |
 | Lost Odyssey | X360 | https://github.com/freefrank/LostOdysseyRecomp/releases |
 | Perfect Dark (PC via DroidDeck) | X360 | https://github.com/CaiusCodes/Perfect-Dark-XBLA-PC-Recomp/releases |
-| Bloodborne | PS4 | https://github.com/ducvd89/Bloodborne-Android/releases |
-| God of War III Remastered | PS4 | https://github.com/zFitness/gow3_android/releases |
+| Poke Daisy | Portables | https://gitlab.com/pokedaisy/pokedaisy/-/releases |
+| Pokemon Pokopia | Switch 2 | https://github.com/Dittobyte/Recompia/releases |
 | Uncharted Collection | PS4 | https://github.com/revvv991/uncharted-android/releases |
 | Zelda Twilight Princess | NGC | https://github.com/TwilitRealm/dusklight/releases |
-| Wind Waker HD | Wii U | https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases |
-| Pokemon Pokopia | Switch 2 | https://github.com/Dittobyte/Recompia/releases |
+| Zelda Wind Waker HD | Wii U | https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases |
 
 Drivers
 
